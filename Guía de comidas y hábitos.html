@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Guía de comidas y hábitos</title>
+<meta name="claude:search" content="Guía práctica para el celular con porciones por comida según cuántas comidas se hagan en el día, ideas de platos, lista de compras tildable, checklist diario de hábitos y calendario de diciembre. Similar a una app de plan de alimentación o checklist.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#faf7f2;--card:#fff;--ink:#2a2622;--mut:#7a7068;--acc:#d9622b;--acc2:#fbe6da;--line:#eadfd3;--ok:#3d8b5f;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1917;--card:#292421;--ink:#f1ebe4;--mut:#a39a91;--acc:#f0875a;--acc2:#3a2a22;--line:#3b342f;--ok:#6cc08f}}
+:root[data-theme="dark"]{--bg:#1c1917;--card:#292421;--ink:#f1ebe4;--mut:#a39a91;--acc:#f0875a;--acc2:#3a2a22;--line:#3b342f;--ok:#6cc08f}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:84px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+header{padding:20px 18px 8px}
+h1{margin:0;font-size:24px}
+header p{margin:4px 0 0;color:var(--mut);font-size:14px}
+main{padding:8px 14px 20px;max-width:640px;margin:0 auto}
+section{display:none}section.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:12px 0}
+h2{font-size:18px;margin:18px 4px 6px}
+h3{font-size:15px;margin:0 0 6px}
+.pill{display:inline-block;background:var(--acc2);color:var(--acc);border-radius:99px;padding:2px 10px;font-size:13px;font-weight:600;margin:2px 4px 2px 0}
+.mut{color:var(--mut);font-size:14px}
+ul{margin:6px 0;padding-left:20px}li{margin:3px 0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+th{color:var(--mut);font-weight:600}
+.chk{display:flex;gap:12px;align-items:flex-start;padding:10px 4px;border-bottom:1px solid var(--line);cursor:pointer}
+.chk:last-child{border-bottom:0}
+.chk input{width:22px;height:22px;accent-color:var(--acc);flex:none;margin-top:2px}
+.chk input:checked+span{text-decoration:line-through;color:var(--mut)}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin:6px 0 2px}
+.bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .25s}
+button.r{background:none;border:1px solid var(--line);color:var(--mut);border-radius:10px;padding:8px 12px;font-size:14px;margin-top:8px}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px))}
+nav button{flex:1;background:none;border:0;color:var(--mut);font-size:12px;padding:6px 0;border-radius:10px}
+nav button b{display:block;font-size:20px;font-weight:400}
+nav button.on{color:var(--acc);background:var(--acc2)}
+.d{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.d:last-child{border-bottom:0}.d b{min-width:74px}
+</style>
+</head>
+<body>
+<header><h1>🍽️ Guía de comidas</h1><p>Fase 1: 8 al 22 de dic · Fase 2: 23 al 31</p></header>
+<main>
+
+<section id="s0" class="on">
+<div class="card"><h3>Meta diaria (Fase 1)</h3>
+<span class="pill">~1.650–1.700 kcal</span><span class="pill">110–115 g proteína</span><span class="pill">170–180 g carbos</span><span class="pill">~54 g grasa</span><span class="pill">22–28 g fibra</span>
+<p class="mut">Déficit moderado (~250–350 kcal/día). El ajuste fino va por la calidad de la comida, la proteína alta y los pasos, no por bajar más las calorías. Fibra moderada: pasarse a 50–70 g suele empeorar la hinchazón.</p></div>
+<h2>Por comida, según cuántas hagas hoy</h2>
+<div class="card scroll"><table>
+<tr><th>Comidas</th><th>Kcal</th><th>Prot.</th><th>Carbos</th><th>Grasa</th><th>Fibra</th></tr>
+<tr><td><b>2</b></td><td>~825</td><td>~56 g</td><td>~90 g</td><td>~27 g</td><td>~13 g</td></tr>
+<tr><td><b>3</b></td><td>~550</td><td>~38 g</td><td>~60 g</td><td>~18 g</td><td>~8 g</td></tr>
+<tr><td><b>4</b></td><td>~420</td><td>~28 g</td><td>~45 g</td><td>~14 g</td><td>~6 g</td></tr></table></div>
+<p class="mut">2 comidas: días de parcial o mucha carga · 3: días normales · 4: días con más hambre repartida. Si un día comés menos, no lo compenses con un atracón a la noche.</p>
+<h2>Reglas del día a día</h2>
+<div class="card"><h3>⏱️ Sin ayunos largos</h3><p style="margin:0">Si desayunás tarde o salteás una comida, hacé una toma real cuando aparezca el hambre en vez de estirar el ayuno hasta la noche. Repartido en 2 o 3 tomas es mejor que todo junto al final.</p></div>
+<div class="card"><h3>🍗 Adaptá a lo que haya y a la panza</h3><p style="margin:0">Pollo, carnes rojas magras, huevos, leche proteica, queso en porción medida, arroz, fideos, tartas y verduras. Ajustá fibra y lácteos si ese día sentís más distensión o gases.</p></div>
+<div class="card"><h3>🚶 Movimiento sin sobrecarga</h3><p style="margin:0">Mantené la fuerza (gym 9, 10, 12, 15, 17, 19 y 22) y sumá caminata tranquila de a poco: ~5.500–6.500 pasos en días manejables. Sin exigencia los días de parcial (11, 18 y 21).</p></div>
+<div class="card" style="background:var(--acc2)"><h3>👀 Señales a vigilar</h3><ul><li>Sueño, frío, fuerza en el gym, tránsito/hinchazón y ánimo</li><li>Si ves señales de estrés energético que persisten: pasá directo a ~1.850–1.950 kcal antes del 23</li></ul></div>
+</section>
+
+<section id="s1">
+<h2>Comida fuerte</h2>
+<p class="mut" style="margin:0 4px">40–55 g prot · 55–80 g carbos · 15–25 g grasa · 8–12 g fibra</p>
+<div class="card"><h3>1 · Proteína + arroz o fideos + verduras</h3><ul><li>150–180 g de pollo o carne magra cocida</li><li>150–200 g de arroz o fideos cocidos</li><li>100–150 g de verduras cocidas (zapallito, zanahoria, calabaza, chaucha)</li></ul></div>
+<div class="card"><h3>2 · Tarta + extra de proteína</h3><ul><li>1 porción de tarta (la masa ya suma grasa y harina)</li><li>Sumá 2 huevos o un trozo de pollo/carne</li></ul></div>
+<div class="card"><h3>3 · Ensalada completa</h3><ul><li>Verduras + ~150 g de pollo o carne</li><li>Una porción de papa, batata, arroz o pan</li><li>Si la panza está sensible: verduras cocidas mejor que crudas en cantidad</li></ul></div>
+<h2>Comida liviana o media</h2>
+<p class="mut" style="margin:0 4px">25–35 g prot · 30–50 g carbos · 10–18 g grasa · 5–8 g fibra</p>
+<div class="card"><ul><li>3–4 huevos + 1 rodaja de pan, fruta o avena</li><li>200–250 mL de leche proteica + avena o pan con algo de queso (cremoso, crema o reggianito, poco)</li><li>Sobras en porción chica: 80–100 g de carne/pollo + arroz, verdura o pan</li></ul></div>
+<div class="card" style="background:var(--acc2)"><h3>Si el día viene con más hinchazón</h3><ul><li>Menos verduras crudas</li><li>No sumes lácteos de golpe si hoy te caen pesados</li><li>Comé más despacio</li><li>Priorizá proteínas simples: pollo, carne, huevo, arroz</li></ul></div>
+</section>
+
+<section id="s2">
+<h2>Hábitos de hoy</h2>
+<div class="card"><div class="mut" id="hp">0 de 0</div><div class="bar"><i id="hb"></i></div>
+<div id="habits"></div>
+<button class="r" id="hr">Reiniciar el día</button></div>
+<p class="mut">Se reinicia solo cada día. Mínimo, sin vueltas.</p>
+</section>
+
+<section id="s3">
+<h2>Lista de compras</h2>
+<div class="card"><div class="mut" id="sp">0 de 0</div><div class="bar"><i id="sb"></i></div><div id="shop"></div>
+<button class="r" id="sr">Destildar todo</button></div>
+</section>
+
+<section id="s4">
+<h2>Diciembre</h2>
+<div class="card">
+<div class="d"><b>Mié 9</b><span>🏋️ Gym</span></div>
+<div class="d"><b>Jue 10</b><span>🏋️ Gym · 💼 Trabajo (llevá una comida o proteína resuelta)</span></div>
+<div class="d"><b>Vie 11</b><span>📝 Parcial</span></div>
+<div class="d"><b>Sáb 12</b><span>🏋️ Gym</span></div>
+<div class="d"><b>Mar 15</b><span>🏋️ Gym</span></div>
+<div class="d"><b>16–17</b><span>💼 Tal vez trabajo · jue 17 🏋️ Gym</span></div>
+<div class="d"><b>Vie 18</b><span>📝 Parcial</span></div>
+<div class="d"><b>Sáb 19</b><span>🏋️ Gym</span></div>
+<div class="d"><b>Lun 21</b><span>📝 Parcial</span></div>
+<div class="d"><b>Mar 22</b><span>🏋️ Gym · último día de Fase 1</span></div>
+</div>
+<div class="card"><h3>Días de parcial</h3><ul><li>Dormí lo mejor posible</li><li>Comidas fáciles de digerir</li><li>Ni atracón ni todo el día sin comer</li><li>Pasos sin exigencia</li></ul></div>
+<div class="card"><h3>Gym</h3><p style="margin:0">Mantené la fuerza sin recortar intensidad por estar a dieta.</p></div>
+<div class="card"><h3>23 al 31 · en lo de mamá</h3><ul><li>Sin gimnasio: mantenimiento ~1.850–1.950 kcal</li><li>Si sale tenis o pádel, sumalo como movimiento extra</li><li>En las fiestas: elegí lo que querés, sin restringirte a cero ni matarte después</li><li>La hinchazón de esos días es sobre todo agua, sal y glucógeno; se acomoda en enero</li></ul></div>
+</section>
+</main>
+
+<nav>
+<button class="on" data-t="0"><b>🎯</b>Metas</button>
+<button data-t="1"><b>🍳</b>Comidas</button>
+<button data-t="2"><b>✅</b>Hábitos</button>
+<button data-t="3"><b>🛒</b>Compras</button>
+<button data-t="4"><b>📅</b>Fechas</button>
+</nav>
+
+<script>
+var HABITS=["Al levantarme: vaso de agua","5–10 min de movimiento tranquilo","Proteína en cada comida","Comer despacio","Pasos: 5.500–6.500 (10–15 min extra de caminata)","Si hay gym: entrené sin recortar intensidad","No estiré el ayuno: comí cuando apareció el hambre","No compensé con un atracón a la noche","Dormir lo mejor posible"];
+var SHOP={"Proteínas":["Pollo (pechuga o muslo sin piel)","Carne magra","Huevos (docena)","Leche proteica o leche sin lactosa"],"Carbohidratos":["Arroz","Fideos","Papa","Batata","Pan","Avena","Fruta de estación"],"Verduras":["Zapallito","Zanahoria","Calabaza","Chauchas","Verduras de hoja"],"Otros":["Tapas de tarta","Queso cremoso o reggianito","Crema (poco)"]};
+var S={h:{d:"",c:{}},s:{}};
+try{var raw=localStorage.getItem("guia-comidas");if(raw)S=JSON.parse(raw)}catch(e){}
+var today=new Date().toISOString().slice(0,10);
+if(S.h.d!==today)S.h={d:today,c:{}};
+function save(){try{localStorage.setItem("guia-comidas",JSON.stringify(S))}catch(e){}}
+function row(id,label,on,fn){var l=document.createElement("label");l.className="chk";var i=document.createElement("input");i.type="checkbox";i.checked=!!on;i.onchange=function(){fn(i.checked);prog();save()};var s=document.createElement("span");s.textContent=label;l.appendChild(i);l.appendChild(s);return l}
+function build(){
+var h=document.getElementById("habits");h.innerHTML="";
+HABITS.forEach(function(t,k){h.appendChild(row(k,t,S.h.c[k],function(v){S.h.c[k]=v}))});
+var s=document.getElementById("shop");s.innerHTML="";
+Object.keys(SHOP).forEach(function(g){var t=document.createElement("h3");t.textContent=g;t.style.margin="12px 0 0";s.appendChild(t);
+SHOP[g].forEach(function(it){s.appendChild(row(it,it,S.s[it],function(v){S.s[it]=v}))})});
+prog()}
+function prog(){
+var a=HABITS.filter(function(_,k){return S.h.c[k]}).length;
+document.getElementById("hp").textContent=a+" de "+HABITS.length;
+document.getElementById("hb").style.width=(a/HABITS.length*100)+"%";
+var all=[].concat.apply([],Object.keys(SHOP).map(function(g){return SHOP[g]}));
+var b=all.filter(function(x){return S.s[x]}).length;
+document.getElementById("sp").textContent=b+" de "+all.length;
+document.getElementById("sb").style.width=(b/all.length*100)+"%"}
+document.getElementById("hr").onclick=function(){S.h={d:today,c:{}};save();build()};
+document.getElementById("sr").onclick=function(){S.s={};save();build()};
+document.querySelectorAll("nav button").forEach(function(b){b.onclick=function(){
+document.querySelectorAll("nav button").forEach(function(x){x.classList.remove("on")});b.classList.add("on");
+document.querySelectorAll("section").forEach(function(x){x.classList.remove("on")});
+document.getElementById("s"+b.dataset.t).classList.add("on");window.scrollTo(0,0)}});
+build();
+</script>
+</body>
+</html>
